@@ -1,0 +1,16 @@
+[package]
+name = "lnln"
+version = "1.0.2"
+edition = "2024"
+rust-version = "1.85"
+description = "LNLN: identificador interno legível por pessoas"
+authors = ["Oscar Neris (https://github.com/osnrjr)"]
+license = "MIT"
+publish = false
+
+# A biblioteca padrão do Rust não traz HMAC, sorteio seguro nem JSON.
+[dependencies]
+getrandom = "0.4.4"
+hmac = "0.13.0"
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+sha2 = "0.11.0"

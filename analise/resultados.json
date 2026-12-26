@@ -1,0 +1,272 @@
+{
+  "versao": "1.0.2",
+  "camadas": {
+    "um_errado": {
+      "posicao": 0.5285714285714286,
+      "verificador": 0.4714285714285714,
+      "aceito": 0.0
+    },
+    "vizinhos_trocados": {
+      "posicao": 1.0,
+      "verificador": 0.0,
+      "aceito": 0.0
+    },
+    "dois_quaisquer_trocados": {
+      "posicao": 0.552619926199262,
+      "verificador": 0.44738007380073797,
+      "aceito": 0.0
+    },
+    "pulou_e_inseriu": {
+      "posicao": 1.0,
+      "verificador": 0.0,
+      "aceito": 0.0
+    },
+    "dois_errados": {
+      "posicao": 0.7816870748299319,
+      "verificador": 0.21755204859356264,
+      "aceito": 0.0007608765765053922
+    },
+    "tres_errados": {
+      "posicao": 0.9007883381924199,
+      "verificador": 0.09878169814368154,
+      "aceito": 0.00042996366389861675
+    },
+    "dois_pares_trocados": {
+      "posicao": 0.0,
+      "verificador": 0.9981684981684982,
+      "aceito": 0.0018315018315018315
+    },
+    "dois_grupos_trocados": {
+      "posicao": 0.0,
+      "verificador": 0.9957258248716625,
+      "aceito": 0.004274175128337454
+    },
+    "inventado_no_formato": {
+      "posicao": 0.0,
+      "verificador": 0.9957264957264957,
+      "aceito": 0.004273504273504274
+    },
+    "texto_aleatorio": {
+      "posicao": 0.999998870498409,
+      "verificador": 1.124674661141168e-06,
+      "aceito": 4.8269298761423525e-09
+    }
+  },
+  "v101": {
+    "dois_errados": 0.0031475566435112384,
+    "vizinhos_posicao": 0.6317921025987174,
+    "texto_aleatorio": 2.231114253861354e-07,
+    "inventado": 0.012345679012345678
+  },
+  "simulacao": {
+    "um_errado": {
+      "posicao": 0.52916,
+      "aceito": 0.0,
+      "casos": 100000
+    },
+    "vizinhos_trocados": {
+      "posicao": 1.0,
+      "aceito": 0.0,
+      "casos": 100000
+    },
+    "dois_quaisquer_trocados": {
+      "posicao": 0.5511140575311532,
+      "aceito": 0.0,
+      "casos": 96539
+    },
+    "pulou_e_inseriu": {
+      "posicao": 1.0,
+      "aceito": 0.0,
+      "casos": 100000
+    },
+    "dois_errados": {
+      "posicao": 0.77977,
+      "aceito": 0.00072,
+      "casos": 100000
+    },
+    "tres_errados": {
+      "posicao": 0.90058,
+      "aceito": 0.00041,
+      "casos": 100000
+    },
+    "dois_pares_trocados": {
+      "posicao": 0.0,
+      "aceito": 0.0017774653544888532,
+      "casos": 99580
+    },
+    "dois_grupos_trocados": {
+      "posicao": 0.0,
+      "aceito": 0.00439,
+      "casos": 100000
+    },
+    "inventado_no_formato": {
+      "posicao": 0.0,
+      "aceito": 0.00463,
+      "casos": 100000
+    }
+  },
+  "mercado": {
+    "luhn": {
+      "um_errado": 0.0,
+      "vizinhos_trocados": 0.022222222222222223,
+      "dois_errados": 0.1111111111111111,
+      "inventado": 0.1,
+      "posicoes": 16
+    },
+    "ean13": {
+      "um_errado": 0.0,
+      "vizinhos_trocados": 0.1111111111111111,
+      "dois_errados": 0.1111111111111111,
+      "inventado": 0.1,
+      "posicoes": 13
+    },
+    "crockford": {
+      "um_errado": 0.0,
+      "vizinhos_trocados": 0.0,
+      "dois_errados": 0.02777618802434713,
+      "inventado": 0.02702702702702703,
+      "posicoes": 27
+    },
+    "cpf": {
+      "um_errado": 0.0018133333333333332,
+      "vizinhos_trocados": 0.0014680205078016393,
+      "dois_errados": 0.0032,
+      "inventado": 0.01002,
+      "posicoes": 11
+    },
+    "iban": {
+      "um_errado": 0.0,
+      "vizinhos_trocados": 0.0,
+      "dois_errados": 0.009328290084225506,
+      "inventado": 0.010309278350515464,
+      "posicoes": 27
+    },
+    "lnln": {
+      "um_errado": 0.0,
+      "vizinhos_trocados": 0.0,
+      "dois_errados": 0.0031756580709572163,
+      "inventado": 0.004273504273504274,
+      "posicoes": 16
+    }
+  },
+  "capacidade": {
+    "por_tipo": 164170508913216,
+    "por_tipo_bits": 47.222188317500425,
+    "tipos": 234,
+    "tipos_sorteaveis": 230,
+    "total": 38415899085692544,
+    "total_bits": 55.09255303708383,
+    "alternativas": {
+      "14_com_pares_ln": 2026796406336,
+      "verificador_de_4": 701583371424
+    },
+    "v101_por_tipo": 16914992230656,
+    "v101_bits": 43.943367748013365,
+    "formatos": {
+      "localizador6": {
+        "espaco": 2176782336,
+        "bits": 31.019550008653873,
+        "meia_chance": 54933.24201048199
+      },
+      "v101": {
+        "espaco": 16914992230656,
+        "bits": 43.943367748013365,
+        "meia_chance": 4842433.102041284
+      },
+      "lnln": {
+        "espaco": 164170508913216,
+        "bits": 47.222188317500425,
+        "meia_chance": 15086041.587128615
+      },
+      "uuid_v7_ms": {
+        "espaco": 18889465931478580854784,
+        "bits": 74.0,
+        "meia_chance": 161822001301.9708
+      },
+      "ulid_ms": {
+        "espaco": 1208925819614629174706176,
+        "bits": 80.0,
+        "meia_chance": 1294576010415.7664
+      },
+      "uuid_v4": {
+        "espaco": 5316911983139663491615228241121378304,
+        "bits": 122.0,
+        "meia_chance": 2.714922669395445e+18
+      },
+      "nanoid21": {
+        "espaco": 85070591730234615865843651857942052864,
+        "bits": 126.0,
+        "meia_chance": 1.085969067758178e+19
+      },
+      "ksuid_s": {
+        "espaco": 340282366920938463463374607431768211456,
+        "bits": 128.0,
+        "meia_chance": 2.171938135516356e+19
+      }
+    },
+    "registros": [
+      {
+        "registros": 100000,
+        "alguma_colisao": 3.0455371644056e-05,
+        "nova_colide": 6.091227995940618e-10,
+        "tentativas_extras": 3.045583541830329e-05
+      },
+      {
+        "registros": 1000000,
+        "alguma_colisao": 0.003040977784122598,
+        "nova_colide": 6.091227995940617e-09,
+        "tentativas_extras": 0.003045610952356311
+      },
+      {
+        "registros": 10000000,
+        "alguma_colisao": 0.2625532297763397,
+        "nova_colide": 6.091227995940618e-08,
+        "tentativas_extras": 0.3045613693408909
+      },
+      {
+        "registros": 50000000,
+        "alguma_colisao": 0.9995065232647957,
+        "nova_colide": 3.0456139979703086e-07,
+        "tentativas_extras": 7.614034842645072
+      },
+      {
+        "registros": 100000000,
+        "alguma_colisao": 0.9999999999999407,
+        "nova_colide": 6.091227995940617e-07,
+        "tentativas_extras": 30.45613967514169
+      }
+    ]
+  },
+  "tentativas": [
+    {
+      "registros": 10000,
+      "sequencial": 1,
+      "localizador6": 217678.2336,
+      "lnln": 16417050891.3216,
+      "uuid_v4": 5.316911983139664e+32,
+      "lnln_dias_a_10_por_segundo": 19001.2163094
+    },
+    {
+      "registros": 100000,
+      "sequencial": 1,
+      "localizador6": 21767.82336,
+      "lnln": 1641705089.13216,
+      "uuid_v4": 5.316911983139664e+31,
+      "lnln_dias_a_10_por_segundo": 1900.12163094
+    },
+    {
+      "registros": 1000000,
+      "sequencial": 1,
+      "localizador6": 2176.782336,
+      "lnln": 164170508.913216,
+      "uuid_v4": 5.316911983139663e+30,
+      "lnln_dias_a_10_por_segundo": 190.012163094
+    }
+  ],
+  "aniversario": {
+    "espaco": 12812904,
+    "registros": 4215,
+    "rodadas": 1000,
+    "com_colisao": 0.509
+  }
+}

@@ -1,0 +1,11 @@
+name: lnln
+description: "LNLN: identificador interno legível por pessoas."
+version: 1.0.2
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+dependencies:
+  crypto: ^3.0.8
+dev_dependencies:
+  test: ^1.34.0
